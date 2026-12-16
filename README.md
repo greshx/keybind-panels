@@ -1,9 +1,9 @@
-# Keybind Panel
+# Keybind Panels
 
-Two slide-in panels for KDE Plasma that show your keyboard shortcuts, so you can look one up without leaving what you're doing.
+These are my custom sliding keybind panels for my KDE Plasma and konsole shortcuts.
 
-- **Meta+/** opens your system shortcuts
-- **Ctrl+/** opens your terminal shortcuts (Konsole)
+- **Meta+/** opens system shortcuts
+- **Ctrl+/** opens terminal shortcuts (Konsole)
 
 Meta is the Windows key on most keyboards.
 
@@ -15,7 +15,7 @@ Meta is the Windows key on most keyboards.
 - If you open both, the first one moves to the top half and the second one takes the bottom half. When you close one, the other goes back to the middle.
 - The panels stay on top of everything, including fullscreen windows, and you can keep typing in your other window while they're open.
 - The shortcuts come from your real KDE and Konsole settings. If you change one, the panel shows the new key the next time you open it.
-- You choose which shortcuts show up, what they're called, and how they're grouped.
+- Highly modular; you can easily choose which shortcuts show up, what they're called, and how they're grouped.
 
 The panels only display shortcuts. Clicking one doesn't run it.
 
@@ -72,7 +72,7 @@ Your settings are in two files:
 | `~/.config/keybind-panel/config.toml` | The system panel, plus the colors and size of both panels |
 | `~/.config/keybind-panel/terminal.toml` | The terminal panel |
 
-Edit these two files, not the copies in this folder. After you save, close and reopen the panel to see the change. If there's a mistake in the file, the panel tells you which line it's on.
+Edit these two files, not the copies in this folder. After you save, close and reopen the panel to see the change.
 
 ### Add, rename or move a shortcut
 
