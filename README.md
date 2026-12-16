@@ -1,6 +1,6 @@
 # Keybind Panels
 
-These are my custom sliding keybind panels for my KDE Plasma and konsole keybinds.
+These are custom sliding keybind panels for my KDE Plasma and konsole keybinds.
 
 - **Meta+/** opens system shortcuts
 - **Ctrl+/** opens terminal shortcuts (Konsole)
