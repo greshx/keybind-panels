@@ -1,0 +1,71 @@
+# Settings for the system panel, and the look of both panels.
+# Terminal shortcuts are in terminal.toml.
+# Save this file, then close and reopen the panel.
+
+[panel]
+width = 0.22             # share of the screen's width
+height = 0.5             # share of the screen's height
+opacity = 0.80           # background only: 0.1 is nearly clear, 1.0 is solid
+background = "#0f1217"
+key_color = "#f5a55c"
+text_color = "#ffffff"
+font_size = 14
+slide_ms = 150           # how long the slide takes, in milliseconds
+italic = []              # orange text to show in italics, like ["editkeys"]
+show_alternates = false  # true shows every key for a shortcut, not just one
+
+# Shortcuts you have not listed below go under "Other":
+#   "changed" = only ones you added or changed yourself
+#   "all"     = every assigned shortcut
+#   "none"    = leave them out
+unlisted = "changed"
+
+# IDs you never want to see. KDE reports these two as changed on a fresh install.
+hide = ["plasmashell/next activity", "plasmashell/previous activity"]
+
+# Each line is "ID" = "blurb". The keys come from KDE, so you never type them.
+# A shortcut with no key assigned is skipped. An empty blurb uses KDE's name.
+# To find IDs, run:  python3 -I ~/.local/share/keybind-panel/keybind-panel.py --list
+# For something KDE does not track, type it yourself:
+#   "text:Meta+Drag" = "Move window"
+
+[groups.Windows]
+"kwin/Window Close" = "Close window"
+"kwin/Walk Through Windows" = "Switch windows"
+"kwin/Walk Through Windows of Current Application" = "Switch within app"
+"kwin/Overview" = "Overview"
+"kwin/Window Maximize" = "Maximize"
+"kwin/Window Minimize" = "Minimize"
+"kwin/Window Quick Tile Left" = "Snap left"
+"kwin/Window Quick Tile Right" = "Snap right"
+"kwin/Window Quick Tile Top" = "Snap top"
+"kwin/Window Quick Tile Bottom" = "Snap bottom"
+"kwin/Window Fullscreen" = "Fullscreen"
+"kwin/Window to Next Screen" = "Move to next screen"
+"kwin/Show Desktop" = "Peek at desktop"
+"kwin/Kill Window" = "Force quit a window"
+
+[groups.Apps]
+"org.kde.krunner.desktop/_launch" = "Search and run"
+"plasmashell/activate application launcher" = "App menu"
+"org.kde.konsole.desktop/_launch" = "Terminal"
+"org.kde.dolphin.desktop/_launch" = "Files"
+"plasmashell/show-on-mouse-pos" = "Clipboard history"
+"org.kde.plasma.emojier.desktop/_launch" = "Emoji picker"
+
+[groups.Screenshots]
+"org.kde.spectacle.desktop/RectangularRegionScreenShot" = "Capture region"
+"org.kde.spectacle.desktop/ActiveWindowScreenShot" = "Capture window"
+"org.kde.spectacle.desktop/FullScreenScreenShot" = "Capture full screen"
+"org.kde.spectacle.desktop/RecordRegion" = "Record region"
+"org.kde.spectacle.desktop/_launch" = "Open Spectacle"
+
+[groups.System]
+"keybind-panel.desktop/_launch" = "System keybinds"
+"keybind-panel-terminal.desktop/_launch" = "Terminal keybinds"
+"ksmserver/Lock Session" = "Lock screen"
+"ksmserver/Log Out" = "Log out menu"
+"kwin/Switch One Desktop to the Left" = "Desktop to the left"
+"kwin/Switch One Desktop to the Right" = "Desktop to the right"
+"kwin/view_zoom_in" = "Zoom in"
+"kwin/view_zoom_out" = "Zoom out"

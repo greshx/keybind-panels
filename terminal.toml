@@ -1,0 +1,53 @@
+# Shortcuts for the terminal panel (Konsole).
+# Colors, size and speed are set in config.toml and apply to both panels.
+# Save this file, then close and reopen the panel.
+
+[panel]
+show_alternates = false  # true shows every key for a shortcut, not just one
+
+# Shortcuts you have not listed below go under "Other":
+#   "changed" = only ones you changed in Konsole
+#   "all"     = every assigned shortcut
+#   "none"    = leave them out
+unlisted = "changed"
+
+# IDs you never want to see, like ["close-window"]
+hide = []
+
+# Each line is "ID" = "blurb". The keys come from Konsole, so you never type them.
+# To change a key, use Settings > Configure Keyboard Shortcuts in Konsole.
+# To find IDs, run:  python3 -I ~/.local/share/keybind-panel/keybind-panel.py --list terminal
+# For keys that belong to the shell instead of Konsole, type them yourself:
+#   "text:Ctrl+R" = "Search past commands"
+
+[groups.Tabs]
+"new-tab" = "New tab"
+"close-session" = "Close tab or pane"
+"next-tab" = "Next tab"
+"previous-tab" = "Previous tab"
+"rename-session" = "Rename tab"
+"new-window" = "New window"
+
+[groups."Copy and find"]
+"edit_copy" = "Copy"
+"edit_paste" = "Paste"
+"edit_find" = "Find"
+"edit_find_next" = "Find next"
+"edit_find_prev" = "Find previous"
+
+[groups.Panes]
+"split-view-left-right" = "Split side by side"
+"split-view-top-bottom" = "Split top and bottom"
+"focus-view-left" = "Go to left pane"
+"focus-view-right" = "Go to right pane"
+"focus-view-above" = "Go to upper pane"
+"focus-view-below" = "Go to lower pane"
+"toggle-maximize-current-view" = "Maximize pane"
+
+[groups.View]
+"enlarge-font" = "Bigger text"
+"shrink-font" = "Smaller text"
+"reset-font-size" = "Reset text size"
+"fullscreen" = "Fullscreen"
+"clear-history-and-reset" = "Clear everything"
+"options_configure_keybinding" = "Change these shortcuts"
